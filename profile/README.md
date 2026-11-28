@@ -5,13 +5,9 @@
 <h1 align="center">DevDock</h1>
 
 <p align="center">
-  Developer tools, automation, and product engineering.
+  Software projects and developer tools.
 </p>
 
 <p align="center">
   <a href="https://devdock.link">devdock.link</a>
 </p>
-
----
-
-Independent software projects with a focus on practical developer tooling, reliable integrations, and workflow automation.
